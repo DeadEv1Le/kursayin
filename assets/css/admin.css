@@ -1,0 +1,45 @@
+.admin-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.admin-filter { padding: 12px; }
+.admin-filter .filter-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); align-items: end; margin: 0; }
+.admin-filter .button { width: 100%; min-height: 44px; }
+.review-card { padding: 20px; }
+.review-card .badge { margin-top: .65rem; }
+.review-card p { margin-top: .65rem; font-size: .875rem; }
+.review-card .report-reason { color: var(--danger); font-size: .75rem; }
+.review-card .actions { margin-top: .75rem; }
+.review-card .item-header .actions { margin-top: 0; }
+.admin-users-table { min-width: 51rem; }
+.admin-users-table td:nth-child(2) { min-width: 17rem; overflow-wrap: anywhere; }
+.chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.chart-card { min-width: 0; padding: 20px; }
+.chart-card h2 { font-size: 1rem; }
+.chart-plot {
+  min-height: 220px;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  margin-block: 1.2rem;
+}
+.chart-axis { position: relative; width: 96%; height: 8rem; border: solid var(--line-strong); border-width: 0 0 1px 1px; }
+.chart-pie-layout { display: flex; align-items: center; justify-content: center; gap: 1rem 1.6rem; width: 100%; }
+.chart-pie {
+  flex: 0 1 130px;
+  min-width: 75px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(#84d9af 0 23.68%, #178457 23.68% 39.47%, #aee9ca 39.47% 48.68%, #0f4432 48.68% 61.84%, #48c186 61.84% 68.42%, #26a56c 68.42%);
+}
+.chart-legend { list-style: none; margin: 0; padding: 0; font-size: .72rem; }
+.chart-legend li { display: flex; align-items: center; gap: .4rem; }
+.chart-legend li::before { width: 9px; height: 9px; background: var(--swatch); content: ""; }
+.chart-bars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; align-items: end; padding-inline: .4rem; }
+.chart-bar { position: relative; height: var(--bar); background: var(--brand); }
+.chart-bar span { position: absolute; inset: calc(100% + .3rem) 0 auto; text-align: center; font-size: .63rem; line-height: 1.2; overflow-wrap: normal; }
+.chart-data summary { padding: .5rem 0; font-size: .875rem; font-weight: 600; cursor: pointer; }
+.chart-data dl { font-size: .875rem; }
+.chart-data dl div { display: flex; justify-content: space-between; gap: .75rem; margin-top: .35rem; }
+.recent-table h2 { margin-bottom: 1rem; font-size: 1rem; }
+@media (max-width: 760px) {
+  .admin-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chart-grid { grid-template-columns: 1fr; }
+}

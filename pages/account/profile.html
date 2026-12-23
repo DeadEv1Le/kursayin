@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile — Hopeline</title>
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <link rel="stylesheet" href="../../assets/css/account.css">
+</head>
+<body>
+  <a class="skip-link button button-primary" href="#page-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">♥</span>Hopeline</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../projects.html">Projects</a>
+        <a href="../volunteering.html">Volunteering</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <span class="language-caption" lang="en" aria-label="Language: English">EN</span>
+        <span class="icon-caption" aria-hidden="true">☾</span>
+        <span class="icon-caption" aria-hidden="true">🔔</span>
+        <details class="user-menu">
+          <summary><span class="avatar" aria-hidden="true">DH</span>Davit<span aria-hidden="true">⌄</span></summary>
+          <nav class="mobile-nav" aria-label="Davit’s account">
+            <a href="overview.html">Account overview</a>
+            <a href="profile.html">Profile</a>
+            <a href="../../index.html">Log out</a>
+          </nav>
+        </details>
+        <details class="mobile-menu">
+          <summary class="button button-secondary"><span aria-hidden="true">☰</span> Menu</summary>
+          <nav class="mobile-nav" aria-label="Mobile navigation">
+            <a href="../../index.html">Home</a>
+            <a href="../projects.html">Projects</a>
+            <a href="../volunteering.html">Volunteering</a>
+            <a href="../about.html">About</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="page-content" class="container dashboard-layout" tabindex="-1">
+    <aside class="dashboard-sidebar">
+      <h2>My Dashboard</h2>
+      <nav class="dashboard-nav" aria-label="My Dashboard">
+        <a href="overview.html">Overview</a>
+        <a href="my-donations.html">My Donations</a>
+        <a href="my-volunteering.html">My Volunteering</a>
+        <a href="my-comments.html">My Comments</a>
+        <a href="profile.html" aria-current="page">Profile</a>
+      </nav>
+    </aside>
+    <div class="dashboard-main">
+      <header class="dashboard-title">
+        <h1 class="page-title">Profile</h1>
+      </header>
+      <section class="card panel" aria-labelledby="personal-details">
+        <h2 class="account-section-title" id="personal-details">Personal details</h2>
+        <p class="detail-note">This is Davit’s demo profile. Changes are not saved.</p>
+        <div class="profile-fields" role="group" aria-label="Profile fields">
+          <div class="name-fields">
+            <div class="field">
+              <label for="first-name">First name</label>
+              <input id="first-name" type="text" value="Davit" maxlength="50" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="last-name">Last name</label>
+              <input id="last-name" type="text" value="Harutyunyan" maxlength="50" autocomplete="off">
+            </div>
+          </div>
+          <div class="field">
+            <label for="profile-email">Email</label>
+            <input id="profile-email" type="email" value="davit@hopeline-demo.example.test" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="profile-phone">Phone (optional)</label>
+            <input id="profile-phone" type="tel" maxlength="30" autocomplete="off">
+          </div>
+          <div class="actions"><button class="button button-primary" type="button" disabled>Save changes</button></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

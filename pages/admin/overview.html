@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Platform Overview — Hopeline</title>
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <link rel="stylesheet" href="../../assets/css/account.css">
+  <link rel="stylesheet" href="../../assets/css/admin.css">
+</head>
+<body>
+  <a class="skip-link button button-primary" href="#page-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">♥</span>Hopeline</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../projects.html">Projects</a>
+        <a href="../volunteering.html">Volunteering</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <span class="language-caption" lang="en" aria-label="Language: English">EN</span>
+        <span class="icon-caption" aria-hidden="true">☾</span>
+        <span class="icon-caption" aria-hidden="true">🔔</span>
+        <details class="user-menu">
+          <summary><span class="avatar" aria-hidden="true">AG</span>Ani<span aria-hidden="true">⌄</span></summary>
+          <nav class="mobile-nav" aria-label="Ani’s account">
+            <a href="../account/overview.html">Account overview</a>
+            <a href="../account/profile.html">Profile</a>
+            <a href="../../index.html">Log out</a>
+          </nav>
+        </details>
+        <details class="mobile-menu">
+          <summary class="button button-secondary"><span aria-hidden="true">☰</span> Menu</summary>
+          <nav class="mobile-nav" aria-label="Mobile navigation">
+            <a href="../../index.html">Home</a>
+            <a href="../projects.html">Projects</a>
+            <a href="../volunteering.html">Volunteering</a>
+            <a href="../about.html">About</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="page-content" class="container dashboard-layout" tabindex="-1">
+    <aside class="dashboard-sidebar">
+      <h2>Admin</h2>
+      <nav class="dashboard-nav" aria-label="Admin">
+        <a href="overview.html" aria-current="page">Overview</a>
+        <a href="organizations.html">Organizations</a>
+        <a href="projects.html">Projects</a>
+        <a href="donations.html">Donations</a>
+        <a href="users.html">Users</a>
+        <a href="reported-comments.html">Comments</a>
+      </nav>
+    </aside>
+    <div class="dashboard-main">
+      <header class="dashboard-title">
+        <h1 class="page-title">Platform Overview</h1>
+        <p>Demo snapshot of activity across the platform.</p>
+      </header>
+      <dl class="metric-grid admin-metrics">
+        <div class="card metric"><dt>Total users</dt><dd>7</dd></div>
+        <div class="card metric"><dt>Organizations</dt><dd>9</dd></div>
+        <div class="card metric"><dt>Active projects</dt><dd>7</dd></div>
+        <div class="card metric"><dt>Total donated</dt><dd>$3,800.00</dd></div>
+        <div class="card metric"><dt>Total donations</dt><dd>12</dd></div>
+        <div class="card metric"><dt>Active volunteers</dt><dd>2</dd></div>
+        <div class="card metric"><dt>Pending projects</dt><dd>1</dd></div>
+        <div class="card metric"><dt>Pending organizations</dt><dd>1</dd></div>
+      </dl>
+      <div class="chart-grid">
+        <section class="card chart-card" aria-label="Donations over time (30 days)">
+          <h2>Donations over time (30 days)</h2>
+          <div class="chart-plot" aria-hidden="true">
+            <div class="chart-axis"></div>
+          </div>
+          <details class="chart-data">
+            <summary>View data</summary>
+            <p class="detail-note muted">No daily figures are included in this demo.</p>
+          </details>
+        </section>
+        <section class="card chart-card" aria-label="Donations by category">
+          <h2>Donations by category</h2>
+          <div class="chart-plot" aria-hidden="true">
+            <div class="chart-pie-layout">
+              <div class="chart-pie"></div>
+              <ul class="chart-legend">
+                <li style="--swatch: #d6f5e3">Community</li>
+                <li style="--swatch: #84d9af">Education</li>
+                <li style="--swatch: #178457">Animals</li>
+                <li style="--swatch: #aee9ca">Disaster relief</li>
+                <li style="--swatch: #0f4432">Environment</li>
+                <li style="--swatch: #48c186">Elderly</li>
+                <li style="--swatch: #26a56c">Medical</li>
+              </ul>
+            </div>
+          </div>
+          <details class="chart-data">
+            <summary>View data</summary>
+            <dl>
+              <div><dt>Community</dt><dd>$0.00</dd></div>
+              <div><dt>Education</dt><dd>$900.00</dd></div>
+              <div><dt>Animals</dt><dd>$600.00</dd></div>
+              <div><dt>Disaster relief</dt><dd>$350.00</dd></div>
+              <div><dt>Environment</dt><dd>$500.00</dd></div>
+              <div><dt>Elderly</dt><dd>$250.00</dd></div>
+              <div><dt>Medical</dt><dd>$1,200.00</dd></div>
+            </dl>
+          </details>
+        </section>
+        <section class="card chart-card" aria-label="Project status distribution">
+          <h2>Project status distribution</h2>
+          <div class="chart-plot" aria-hidden="true">
+            <div class="chart-axis chart-bars">
+              <div class="chart-bar" style="--bar: 100%"><span>Active</span></div>
+              <div class="chart-bar" style="--bar: 14.3%"><span>Completed</span></div>
+              <div class="chart-bar" style="--bar: 14.3%"><span>Pending approval</span></div>
+              <div class="chart-bar" style="--bar: 14.3%"><span>Rejected</span></div>
+            </div>
+          </div>
+          <details class="chart-data">
+            <summary>View data</summary>
+            <dl>
+              <div><dt>Active</dt><dd>7</dd></div>
+              <div><dt>Completed</dt><dd>1</dd></div>
+              <div><dt>Pending approval</dt><dd>1</dd></div>
+              <div><dt>Rejected</dt><dd>1</dd></div>
+            </dl>
+          </details>
+        </section>
+      </div>
+      <section class="recent-table" aria-labelledby="recent-title">
+        <h2 id="recent-title">Recent donations</h2>
+        <div class="card table-scroll" tabindex="0" role="region" aria-label="Donations">
+          <table class="demo-table admin-donations-table" aria-label="Donations">
+            <thead><tr><th scope="col">Donor</th><th scope="col">Project</th><th scope="col">Amount</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>Lilit Sargsyan</td>
+                <td>Warm Meals for Older Neighbors</td>
+                <td class="table-compact">$250.00</td>
+                <td class="table-compact"><time datetime="2026-10-18">Oct 18, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+              <tr>
+                <td>Davit Harutyunyan</td>
+                <td>Flood Recovery Kits for Families</td>
+                <td class="table-compact">$350.00</td>
+                <td class="table-compact"><time datetime="2026-10-17">Oct 17, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+              <tr>
+                <td>Hayk Mkrtchyan</td>
+                <td>Warm Kennels for Rescue Dogs</td>
+                <td class="table-compact">$200.00</td>
+                <td class="table-compact"><time datetime="2026-10-16">Oct 16, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+              <tr>
+                <td>Mariam Petrosyan</td>
+                <td>Warm Kennels for Rescue Dogs</td>
+                <td class="table-compact">$400.00</td>
+                <td class="table-compact"><time datetime="2026-10-15">Oct 15, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+              <tr>
+                <td>Anonymous</td>
+                <td>Native Trees for Tsaghkadzor</td>
+                <td class="table-compact">$200.00</td>
+                <td class="table-compact"><time datetime="2026-10-14">Oct 14, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+              <tr>
+                <td>Lilit Sargsyan</td>
+                <td>Native Trees for Tsaghkadzor</td>
+                <td class="table-compact">$300.00</td>
+                <td class="table-compact"><time datetime="2026-10-13">Oct 13, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+              <tr>
+                <td>Hayk Mkrtchyan</td>
+                <td>School Bags for Tavush Students</td>
+                <td class="table-compact">$400.00</td>
+                <td class="table-compact"><time datetime="2026-10-12">Oct 12, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+              <tr>
+                <td>Davit Harutyunyan</td>
+                <td>School Bags for Tavush Students</td>
+                <td class="table-compact">$500.00</td>
+                <td class="table-compact"><time datetime="2026-10-11">Oct 11, 2026</time></td>
+                <td class="table-compact"><span class="badge">COMPLETED</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

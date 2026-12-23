@@ -1,0 +1,68 @@
+/* Shared account and admin layout */
+.dashboard-layout { display: grid; grid-template-columns: 224px minmax(0, 1fr); gap: 32px; padding-block: clamp(1.75rem, 4vw, 2.5rem); align-content: start; }
+.dashboard-sidebar h2 { margin-bottom: 16px; font-size: 1.125rem; font-weight: 700; }
+.dashboard-nav { display: grid; gap: 4px; }
+.dashboard-nav a { padding: 9px 12px; border-radius: var(--radius-small); color: var(--muted); font-size: .875rem; text-decoration: none; }
+.dashboard-nav a:hover { background: var(--mint); color: var(--brand-strong); }
+.dashboard-nav a[aria-current="page"] { color: var(--surface); background: var(--brand); font-weight: 500; }
+.dashboard-main { min-width: 0; }
+.dashboard-main > * + * { margin-top: 24px; }
+.dashboard-title p { color: var(--muted); margin-top: .45rem; }
+.account-section-title { font-size: 1rem; font-weight: 700; }
+.dashboard-main .after-table { margin-top: 20px; }
+.panel { padding: 20px; }
+.panel > * + * { margin-top: .75rem; }
+.panel-header, .item-header { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .55rem 1rem; }
+.panel-header .text-link { font-size: .875rem; }
+.account-callout { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; background: var(--mint); }
+.account-callout > .button { margin-top: 0; }
+.account-callout p { color: var(--muted); font-size: .875rem; margin-top: .45rem; }
+.metric-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.metric { padding: 16px 20px; }
+.metric dt { color: var(--muted); font-size: .875rem; }
+.metric dd { order: -1; color: var(--brand-strong); font-size: 26px; line-height: 1.5; font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dashboard-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.recent-list { margin: 0; padding: 0; list-style: none; }
+.recent-list li { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: .3rem .65rem; padding: .65rem 0; border-bottom: 1px solid var(--line); }
+.recent-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.recent-name { margin: 0; min-width: 0; font-size: .875rem; overflow-wrap: anywhere; }
+.recent-name a { text-decoration: none; }
+.recent-name a:hover { color: var(--brand-strong); text-decoration: underline; }
+.recent-list time { display: block; font-size: .75rem; color: var(--muted); }
+.recent-amount { display: flex; align-items: center; gap: .5rem; font-size: .875rem; white-space: nowrap; }
+.demo-link { text-align: right; color: var(--muted); font-size: .875rem; }
+.item-header h2 { font-size: 1rem; }
+.item-header time { font-size: .75rem; color: var(--muted); }
+.profile-fields { display: grid; gap: 16px; }
+.profile-fields .actions { margin-top: .5rem; }
+
+/* Tables remain semantic on narrow screens. */
+.table-scroll { overflow-x: auto; }
+.demo-table { width: 100%; min-width: 38rem; border-collapse: collapse; text-align: left; font-size: .875rem; }
+.demo-table th, .demo-table td { padding: 12px 16px; vertical-align: middle; }
+.demo-table th { background: var(--page); color: var(--muted); text-transform: uppercase; font-size: .75rem; font-weight: 600; white-space: nowrap; }
+.demo-table td { border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.demo-table td .text-link { text-decoration: none; }
+.demo-table td .text-link:hover { text-decoration: underline; }
+.table-compact { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.demo-table .button { white-space: nowrap; min-height: 38px; }
+.personal-donations-table td:first-child, .applications-table td:first-child { min-width: 14rem; }
+.admin-donations-table td:first-child { min-width: 9rem; overflow-wrap: normal; }
+.admin-donations-table td:nth-child(2) { min-width: 13rem; }
+
+@media (max-width: 1023px) {
+  .dashboard-layout { grid-template-columns: 1fr; gap: 24px; }
+  .dashboard-sidebar h2 { margin-bottom: .55rem; }
+  .dashboard-nav { display: flex; flex-wrap: wrap; }
+  .dashboard-nav a { white-space: nowrap; }
+}
+@media (max-width: 740px) {
+  .dashboard-panels { grid-template-columns: 1fr; }
+  .metric-grid { gap: .55rem; }
+  .metric { padding: .65rem; }
+  .metric dd { font-size: clamp(1rem, 5vw, 1.625rem); }
+  .metric dt { font-size: .75rem; }
+}
+@media (max-width: 390px) {
+  .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

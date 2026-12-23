@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Users — Hopeline</title>
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <link rel="stylesheet" href="../../assets/css/account.css">
+  <link rel="stylesheet" href="../../assets/css/admin.css">
+</head>
+<body>
+  <a class="skip-link button button-primary" href="#page-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">♥</span>Hopeline</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../projects.html">Projects</a>
+        <a href="../volunteering.html">Volunteering</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <span class="language-caption" lang="en" aria-label="Language: English">EN</span>
+        <span class="icon-caption" aria-hidden="true">☾</span>
+        <span class="icon-caption" aria-hidden="true">🔔</span>
+        <details class="user-menu">
+          <summary><span class="avatar" aria-hidden="true">AG</span>Ani<span aria-hidden="true">⌄</span></summary>
+          <nav class="mobile-nav" aria-label="Ani’s account">
+            <a href="../account/overview.html">Account overview</a>
+            <a href="../account/profile.html">Profile</a>
+            <a href="../../index.html">Log out</a>
+          </nav>
+        </details>
+        <details class="mobile-menu">
+          <summary class="button button-secondary"><span aria-hidden="true">☰</span> Menu</summary>
+          <nav class="mobile-nav" aria-label="Mobile navigation">
+            <a href="../../index.html">Home</a>
+            <a href="../projects.html">Projects</a>
+            <a href="../volunteering.html">Volunteering</a>
+            <a href="../about.html">About</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="page-content" class="container dashboard-layout" tabindex="-1">
+    <aside class="dashboard-sidebar">
+      <h2>Admin</h2>
+      <nav class="dashboard-nav" aria-label="Admin">
+        <a href="overview.html">Overview</a>
+        <a href="organizations.html">Organizations</a>
+        <a href="projects.html">Projects</a>
+        <a href="donations.html">Donations</a>
+        <a href="users.html" aria-current="page">Users</a>
+        <a href="reported-comments.html">Comments</a>
+      </nav>
+    </aside>
+    <div class="dashboard-main">
+      <header class="dashboard-title">
+        <h1 class="page-title">Users</h1>
+      </header>
+      <div class="card admin-filter">
+        <fieldset class="filter-fields" aria-label="Static filters" disabled>
+          <div class="field">
+            <label for="demo-search">Search name or email</label>
+            <input id="demo-search" type="search" disabled>
+          </div>
+          <div class="field">
+            <label for="demo-filter">Role</label>
+            <select id="demo-filter" disabled>
+              <option>All roles</option>
+              <option>USER</option>
+              <option>ORGANIZATION</option>
+              <option>ADMIN</option>
+            </select>
+          </div>
+          <button class="button button-secondary" type="button" disabled>Filter</button>
+        </fieldset>
+      </div>
+      <div class="card table-scroll" tabindex="0" role="region" aria-label="Users">
+        <table class="demo-table admin-users-table" aria-label="Users">
+          <thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Role</th><th scope="col">Joined</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Updated Account</td>
+              <td>ux-check-1793540032306720000@example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Updated Account</td>
+              <td>ux-check-1793537386915627000@example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Updated Account</td>
+              <td>ux-check-1793537310177423000@example.test</td>
+              <td class="table-compact"><span class="badge">USER</span></td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Updated Account</td>
+              <td>ux-check-1793536986149298000@example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Updated Account</td>
+              <td>ux-check-1793536916856831000@example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Demo Account</td>
+              <td>demo-user@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">USER</span></td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Updated Account</td>
+              <td>ux-check-1793526377873051000@example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Hayk Mkrtchyan</td>
+              <td>hayk@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">USER</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Tatev Vardanyan</td>
+              <td>owner.animals@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Arman Ghazaryan</td>
+              <td>owner.pending@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Davit Harutyunyan</td>
+              <td>davit@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">USER</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Mariam Petrosyan</td>
+              <td>mariam@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">USER</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Lilit Sargsyan</td>
+              <td>lilit@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">USER</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Gor Simonyan</td>
+              <td>owner.green@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Narek Avetisyan</td>
+              <td>narek@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">USER</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Ani Grigoryan</td>
+              <td>admin@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">ADMIN</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+            <tr>
+              <td>Sona Manukyan</td>
+              <td>owner.care@hopeline-demo.example.test</td>
+              <td class="table-compact"><span class="badge">ORGANIZATION</span></td>
+              <td class="table-compact"><time datetime="2026-09-17">Sep 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">ACTIVE</span></td>
+              <td class="table-compact"><button class="button button-secondary" type="button" disabled>Suspend</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

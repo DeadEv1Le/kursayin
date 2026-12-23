@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donations — Hopeline</title>
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <link rel="stylesheet" href="../../assets/css/account.css">
+  <link rel="stylesheet" href="../../assets/css/admin.css">
+</head>
+<body>
+  <a class="skip-link button button-primary" href="#page-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">♥</span>Hopeline</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../projects.html">Projects</a>
+        <a href="../volunteering.html">Volunteering</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <span class="language-caption" lang="en" aria-label="Language: English">EN</span>
+        <span class="icon-caption" aria-hidden="true">☾</span>
+        <span class="icon-caption" aria-hidden="true">🔔</span>
+        <details class="user-menu">
+          <summary><span class="avatar" aria-hidden="true">AG</span>Ani<span aria-hidden="true">⌄</span></summary>
+          <nav class="mobile-nav" aria-label="Ani’s account">
+            <a href="../account/overview.html">Account overview</a>
+            <a href="../account/profile.html">Profile</a>
+            <a href="../../index.html">Log out</a>
+          </nav>
+        </details>
+        <details class="mobile-menu">
+          <summary class="button button-secondary"><span aria-hidden="true">☰</span> Menu</summary>
+          <nav class="mobile-nav" aria-label="Mobile navigation">
+            <a href="../../index.html">Home</a>
+            <a href="../projects.html">Projects</a>
+            <a href="../volunteering.html">Volunteering</a>
+            <a href="../about.html">About</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="page-content" class="container dashboard-layout" tabindex="-1">
+    <aside class="dashboard-sidebar">
+      <h2>Admin</h2>
+      <nav class="dashboard-nav" aria-label="Admin">
+        <a href="overview.html">Overview</a>
+        <a href="organizations.html">Organizations</a>
+        <a href="projects.html">Projects</a>
+        <a href="donations.html" aria-current="page">Donations</a>
+        <a href="users.html">Users</a>
+        <a href="reported-comments.html">Comments</a>
+      </nav>
+    </aside>
+    <div class="dashboard-main">
+      <header class="dashboard-title">
+        <h1 class="page-title">Donations</h1>
+      </header>
+      <div class="card admin-filter">
+        <fieldset class="filter-fields" aria-label="Static filters" disabled>
+          <div class="field">
+            <label for="demo-filter">Status</label>
+            <select id="demo-filter" disabled>
+              <option>All</option>
+              <option>COMPLETED</option>
+              <option>REFUNDED</option>
+              <option>FAILED</option>
+            </select>
+          </div>
+          <button class="button button-secondary" type="button" disabled>Filter</button>
+        </fieldset>
+      </div>
+      <div class="card table-scroll" tabindex="0" role="region" aria-label="Donations">
+        <table class="demo-table admin-donations-table" aria-label="Donations">
+          <thead><tr><th scope="col">Donor</th><th scope="col">Project</th><th scope="col">Amount</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Davit Harutyunyan</td>
+              <td>ux-check-1793537310177423000 updated</td>
+              <td class="table-compact">$13.00</td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge badge-closed">FAILED</span></td>
+            </tr>
+            <tr>
+              <td>Anonymous</td>
+              <td>ux-check-1793537310177423000 updated</td>
+              <td class="table-compact">$25.00</td>
+              <td class="table-compact"><time datetime="2026-11-01">Nov 1, 2026</time></td>
+              <td class="table-compact"><span class="badge">REFUNDED</span></td>
+            </tr>
+            <tr>
+              <td>Mariam Petrosyan</td>
+              <td>Flood Recovery Kits for Families</td>
+              <td class="table-compact">$13.00</td>
+              <td class="table-compact"><time datetime="2026-10-30">Oct 30, 2026</time></td>
+              <td class="table-compact"><span class="badge badge-closed">FAILED</span></td>
+            </tr>
+            <tr>
+              <td>Lilit Sargsyan</td>
+              <td>Warm Meals for Older Neighbors</td>
+              <td class="table-compact">$250.00</td>
+              <td class="table-compact"><time datetime="2026-10-18">Oct 18, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Davit Harutyunyan</td>
+              <td>Flood Recovery Kits for Families</td>
+              <td class="table-compact">$350.00</td>
+              <td class="table-compact"><time datetime="2026-10-17">Oct 17, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Hayk Mkrtchyan</td>
+              <td>Warm Kennels for Rescue Dogs</td>
+              <td class="table-compact">$200.00</td>
+              <td class="table-compact"><time datetime="2026-10-16">Oct 16, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Mariam Petrosyan</td>
+              <td>Warm Kennels for Rescue Dogs</td>
+              <td class="table-compact">$400.00</td>
+              <td class="table-compact"><time datetime="2026-10-15">Oct 15, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Anonymous</td>
+              <td>Native Trees for Tsaghkadzor</td>
+              <td class="table-compact">$200.00</td>
+              <td class="table-compact"><time datetime="2026-10-14">Oct 14, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Lilit Sargsyan</td>
+              <td>Native Trees for Tsaghkadzor</td>
+              <td class="table-compact">$300.00</td>
+              <td class="table-compact"><time datetime="2026-10-13">Oct 13, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Hayk Mkrtchyan</td>
+              <td>School Bags for Tavush Students</td>
+              <td class="table-compact">$400.00</td>
+              <td class="table-compact"><time datetime="2026-10-12">Oct 12, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Davit Harutyunyan</td>
+              <td>School Bags for Tavush Students</td>
+              <td class="table-compact">$500.00</td>
+              <td class="table-compact"><time datetime="2026-10-11">Oct 11, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Mariam Petrosyan</td>
+              <td>Mobile Health Visits for Rural Families</td>
+              <td class="table-compact">$200.00</td>
+              <td class="table-compact"><time datetime="2026-10-10">Oct 10, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Anonymous</td>
+              <td>Mobile Health Visits for Rural Families</td>
+              <td class="table-compact">$250.00</td>
+              <td class="table-compact"><time datetime="2026-10-09">Oct 9, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Lilit Sargsyan</td>
+              <td>Mobile Health Visits for Rural Families</td>
+              <td class="table-compact">$300.00</td>
+              <td class="table-compact"><time datetime="2026-10-08">Oct 8, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+            <tr>
+              <td>Davit Harutyunyan</td>
+              <td>Mobile Health Visits for Rural Families</td>
+              <td class="table-compact">$450.00</td>
+              <td class="table-compact"><time datetime="2026-10-07">Oct 7, 2026</time></td>
+              <td class="table-compact"><span class="badge">COMPLETED</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
